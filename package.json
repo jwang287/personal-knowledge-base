@@ -1,0 +1,23 @@
+{
+  "name": "personal-knowledge-base",
+  "version": "0.1.0",
+  "description": "个人知识库管理工具",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "echo \"开发服务器启动脚本待实现\"",
+    "cli": "echo \"CLI 启动脚本待实现\"",
+    "test": "echo \"测试脚本待实现\"",
+    "lint": "echo \"代码检查脚本待实现\""
+  },
+  "keywords": [
+    "knowledge-base",
+    "notes",
+    "personal",
+    "pkm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
